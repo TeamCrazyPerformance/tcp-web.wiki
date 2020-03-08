@@ -1,10 +1,6 @@
-:toc: macro
-:toc-title:
-:toclevels: 99
 
 # ✅ tcp-web 's 커밋 가이드
 
-toc::[]
 
 ## 📐 커밋 규칙
 
