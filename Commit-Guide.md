@@ -43,11 +43,6 @@
 
 # 📌 참고
 
-https://github.com/connect-foundation/2019-07/wiki/commit-convention[7조]
-
-https://github.com/connect-foundation/2019-18/wiki[18조-사아조]
-
-https://github.com/connect-foundation/2019-21/wiki/Team-Rules[21조]
 
 https://djkeh.github.io/articles/How-to-write-a-git-commit-message-kor/[좋은 git 커밋 메시지를 작성하기 위한 8가지 약속]
 
